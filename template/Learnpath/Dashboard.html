@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Dasbor · Learnpath Admin</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Tailwind CSS v4 (browser build) -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --color-brand-50:  #EEF0FB;
+    --color-brand-100: #DDE0F6;
+    --color-brand-200: #B8BEEC;
+    --color-brand-300: #8E96DE;
+    --color-brand-400: #5663C2;
+    --color-brand-500: #2C3CA3;
+    --color-brand-600: #12237D;
+    --color-brand-700: #0E1B62;
+    --color-brand-800: #0A1349;
+    --color-brand-900: #060B30;
+    --color-surface:   #F7F8FD;
+    --color-card:      #FFFFFF;
+    --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  }
+</style>
+
+<style>
+  html, body { background: #F7F8FD; }
+  body { font-family: "Poppins", system-ui, sans-serif; }
+  /* nicer scrollbar in sidebar */
+  aside nav::-webkit-scrollbar { width: 6px; }
+  aside nav::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 4px; }
+</style>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body class="bg-surface text-slate-800 antialiased">
+<div id="root"></div>
+
+<script type="text/babel" src="dashboard-icons.jsx"></script>
+<script type="text/babel" src="dashboard-charts.jsx"></script>
+<script type="text/babel" src="dashboard-app.jsx"></script>
+</body>
+</html>
